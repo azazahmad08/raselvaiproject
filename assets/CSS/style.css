@@ -1,0 +1,51 @@
+/* ===========================
+   Font Setup
+=========================== */
+body {
+  font-family: 'Outfit', sans-serif;
+}
+h1, h2, h3, h4 {
+  font-family: 'Red Hat Display', sans-serif;
+}
+
+/* ===========================
+   Force Styles
+=========================== */
+
+/* Sticky Header */
+.sticky {
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Dropdown hover (force fix for Tailwind hidden behavior) */
+.dropdown:hover .dropdown-menu {
+  display: block !important;
+}
+
+/* Button Styling */
+.primary-btn {
+  font-family: 'Outfit', sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Section Spacing */
+section {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+/* Container Width */
+.container {
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+/* Mobile Menu Animation */
+.mobile-menu {
+  transition: all 0.3s ease-in-out;
+}

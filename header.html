@@ -1,0 +1,72 @@
+<header id="mainHeader" class="header fixed top-0 left-0 w-full z-50 transition-all duration-300">
+  <nav class="navbar container max-w-[1250px] mx-auto flex justify-between items-center py-4 px-6 bg-white/70 backdrop-blur-md rounded-b-2xl shadow-sm">
+    <!-- Logo -->
+    <div class="logo">
+      <img src="assets/img/logo.png" alt="Logo" class="h-8">
+    </div>
+
+    <!-- Menu -->
+    <ul class="menu hidden md:flex items-center space-x-8 text-[16px] leading-[24px] font-normal">
+      <li><a href="#" class="hover:text-green-600">Projects</a></li>
+
+      <li class="dropdown relative group">
+        <a href="#" class="hover:text-green-600">Services</a>
+        <ul class="dropdown-menu absolute hidden group-hover:block bg-white shadow-lg rounded-md mt-2 py-2 w-48">
+          <li><a href="#" class="block px-4 py-2 hover:bg-green-100">Web Design</a></li>
+          <li><a href="#" class="block px-4 py-2 hover:bg-green-100">UI UX Design</a></li>
+          <li><a href="#" class="block px-4 py-2 hover:bg-green-100">WordPress Design</a></li>
+          <li><a href="#" class="block px-4 py-2 hover:bg-green-100">Shopify Design</a></li>
+          <li><a href="#" class="block px-4 py-2 hover:bg-green-100">Webflow Design</a></li>
+        </ul>
+      </li>
+
+      <li><a href="#" class="hover:text-green-600">Pricing</a></li>
+
+      <li class="dropdown relative group">
+        <a href="#" class="hover:text-green-600">More</a>
+        <ul class="dropdown-menu absolute hidden group-hover:block bg-white shadow-lg rounded-md mt-2 py-2 w-48">
+          <li><a href="#" class="block px-4 py-2 hover:bg-green-100">Home</a></li>
+          <li><a href="#" class="block px-4 py-2 hover:bg-green-100">About Us</a></li>
+          <li><a href="#" class="block px-4 py-2 hover:bg-green-100">Meet The Team</a></li>
+          <li><a href="#" class="block px-4 py-2 hover:bg-green-100">Blog</a></li>
+          <li><a href="#" class="block px-4 py-2 hover:bg-green-100">Contact Us</a></li>
+        </ul>
+      </li>
+    </ul>
+
+    <!-- Right Button -->
+    <a href="#" class="primary-btn hidden md:inline-block bg-green-600 text-white px-6 py-2 rounded-lg hover:bg-green-700 transition">
+      Start a Project
+    </a>
+
+    <!-- Mobile Button -->
+    <div class="mobile-btn md:hidden text-2xl cursor-pointer" id="menuToggle">
+      ☰
+    </div>
+  </nav>
+</header>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu hidden md:hidden fixed bottom-4 left-1/2 -translate-x-1/2 bg-black text-white rounded-3xl w-[90%] max-w-md py-3 px-5 flex justify-around items-center shadow-lg" id="mobileMenu">
+  <a href="#" class="flex flex-col items-center text-sm">Projects</a>
+  <a href="#" class="flex flex-col items-center text-sm">Services</a>
+  <a href="#" class="flex flex-col items-center text-sm">Pricing</a>
+  <a href="#" class="flex flex-col items-center text-sm">More</a>
+</div>
+
+<script>
+  // Sticky blur effect
+  window.addEventListener("scroll", () => {
+    const header = document.getElementById("mainHeader");
+    header.classList.toggle("sticky", window.scrollY > 20);
+  });
+
+  // Mobile menu toggle
+  const menuToggle = document.getElementById("menuToggle");
+  const mobileMenu = document.getElementById("mobileMenu");
+
+  menuToggle.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+    mobileMenu.classList.toggle("flex");
+  });
+</script>

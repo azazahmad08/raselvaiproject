@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fixtech Portfolio</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Red+Hat+Display:wght@700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body class="font-[Outfit] bg-gradient-to-r from-[#FAFBF7] to-[#F1FAFA] text-gray-900">
+
+  <!-- Header Include -->
+  <div id="header-placeholder"></div>
+
+  <!-- Hero Section Example -->
+  <section class="text-center py-[100px] max-w-[1250px] mx-auto">
+    <h1 class="font-[Red Hat Display] text-[72px] leading-[86px] font-bold">
+      Easily edit any custom HTML
+    </h1>
+    <p class="text-[18px] leading-[27px] font-normal mt-4 max-w-2xl mx-auto">
+      No coding required. Easily edit & reuse your custom templates effortlessly.
+    </p>
+  </section>
+<!-- Hero Section -->
+<section class="hero text-center py-[100px] max-w-[1250px] mx-auto">
+  <div class="inline-block bg-white/70 backdrop-blur-sm border border-green-300 px-6 py-2 rounded-full text-[16px] leading-[24px] font-normal text-green-700 mb-8 animate-fadeIn">
+    🌟 Start Your Project Today
+  </div>
+
+  <h1 class="font-[Red_Hat_Display] text-[72px] leading-[86px] font-bold text-gray-900">
+    Creative Web Design
+  </h1>
+  <h2 class="font-[Red_Hat_Display] text-[72px] leading-[86px] font-bold text-green-600">
+    Custom Solutions
+  </h2>
+
+  <p class="text-[18px] leading-[27px] font-normal max-w-2xl mx-auto mt-6 text-gray-700">
+    Elevate your brand with responsive websites that engage audiences, inspire trust, and drive lasting results.
+  </p>
+
+  <!-- Animated Glow Button -->
+  <div class="flex justify-center gap-4 mt-10">
+    <a href="#" class="relative inline-flex items-center justify-center px-8 py-3 font-medium text-white rounded-xl overflow-hidden group">
+      <span class="absolute inset-0 rounded-xl border-[2px] border-transparent before:absolute before:inset-0 before:rounded-xl before:border-[2px] before:border-green-500 before:animate-rotateGlow"></span>
+      <span class="relative bg-green-600 px-8 py-3 rounded-xl z-10 hover:bg-green-700 transition">
+        Start For Free →
+      </span>
+    </a>
+
+    <a href="#"
+       class="border border-gray-300 text-gray-800 px-8 py-3 rounded-xl font-medium hover:bg-gray-100 transition">
+      Explore Services
+    </a>
+  </div>
+</section>
+
+
+  <script>
+    // Load header.html dynamically
+    fetch("header.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("header-placeholder").innerHTML = data);
+  </script>
+</body>
+</html>
